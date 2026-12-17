@@ -2117,7 +2117,7 @@
       const clampedDelta = Math.max(-120, Math.min(120, rawDelta));
       const speedModifier = 0.3;
       const addedVelocity = -clampedDelta * speedModifier;
-      const MAX_VELOCITY = 10;
+      const MAX_VELOCITY = 15;
       
       velocityY = Math.max(-MAX_VELOCITY, Math.min(MAX_VELOCITY, velocityY + addedVelocity));
     }, { passive: false });
